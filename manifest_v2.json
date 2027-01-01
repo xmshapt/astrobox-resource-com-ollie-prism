@@ -25,6 +25,11 @@
       "version": "2.2.3",
       "file_name": "downloads/Prism.release.rpk",
       "versionCode": 8
+    },
+    "xmb10p": {
+      "version": "2.2.3",
+      "file_name": "downloads/Prism.release-xmb10p.rpk",
+      "versionCode": 8
     }
   },
   "ext": {
