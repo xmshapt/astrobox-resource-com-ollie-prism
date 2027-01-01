@@ -1,0 +1,44 @@
+{
+  "item": {
+    "id": "com.ollie.prism",
+    "restype": "quick_app",
+    "name": "光棱",
+    "description": "【光棱】\n一条蓝色隧道，一枚光点，按准每一次转向，冲到你手快为止。\n\n《光棱》是专为小米手环 9 Pro 打造的真 3D 极速穿越游戏。握紧手腕，跟着棱光一路向前：隧道在你身前不断收窄、加速，迎面而来的棱光门只看你按得准不准。点屏变道，或者干脆抬腕倾斜转向，手柄般的操作，手表就能玩。\n\n▍五种模式，各有脾气\n· 巡航：标准节奏，先熟悉手感\n· 冲刺：更快、更密，一刻不能走神\n· 生存：一次失误就结束，比谁撑得久\n· 镜像：轨道左右互换，练熟了的来挑战\n· 狂潮：满屏障碍与金晶，越乱越上瘾\n\n▍越跑越快，越跑越险\n每穿过一批棱光门速度就往上提，隧道颜色也从冷静的蓝逐渐烧到炽热。每局成绩都会记下，刷新自己的最佳。\n\n▍金晶与商店\n沿途收集金晶，用它在商店里换取五款飞船涂装，以及磁力、时缓、护盾三种核心，让每一局都有新玩法。\n\n▍抬腕就能玩\n· 点屏转向：单指轻点即变道\n· 体感转向：设置里开启，倾斜手腕变道，三档灵敏度可选，倾斜一次只变一轨，不误触\n· 蓝牙耳机：连接自己的耳机后可外放音乐与提示音，也可在列表里挑选要连的设备；没连耳机时自动改用手环振动提示\n\n▍适合手环的干净界面\n没有花哨堆砌，冷蓝色调、清晰的隧道与按钮，每一屏都按 336×480 小屏单独排版，不退出手势。打开即玩，关掉即退。\n\n随时打开，跑一局。（无蓝牙音频）需下载kern",
+    "preview": [
+      "media/preview-title.png",
+      "media/preview-play.png",
+      "media/preview-pause.png",
+      "media/preview-v22-settings.png"
+    ],
+    "icon": "media/prism-icon-192.png",
+    "cover": "media/prism-cover-3x2.png",
+    "author": [
+      {
+        "name": "apt",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb9p": {
+      "version": "2.2.3",
+      "file_name": "downloads/Prism.release.rpk",
+      "versionCode": 8
+    }
+  },
+  "ext": {
+    "bundledResources": {
+      "required": [
+        {
+          "type": "resource",
+          "id": "kern"
+        },
+        {
+          "type": "resource",
+          "id": "canopus_manager"
+        }
+      ]
+    }
+  }
+}
