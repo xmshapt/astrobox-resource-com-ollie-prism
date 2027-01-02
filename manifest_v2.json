@@ -11,7 +11,7 @@
       "media/preview-v22-settings.png"
     ],
     "icon": "media/prism-icon-192.png",
-    "cover": "media/prism-cover-3x2.png",
+    "cover": "media/prism-cover-3x2 (3).png",
     "author": [
       {
         "name": "apt",
@@ -19,7 +19,13 @@
       }
     ]
   },
-  "links": [],
+  "links": [
+    {
+      "title": "爱发电",
+      "url": "https://ifdian.net/a/aptaptyes",
+      "icon": "book-open"
+    }
+  ],
   "downloads": {
     "xmb9p": {
       "version": "2.2.3",
